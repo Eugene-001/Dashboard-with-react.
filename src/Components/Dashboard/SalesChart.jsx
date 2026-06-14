@@ -59,7 +59,7 @@ function SalesChart() {
 
                     <div className='w-3 h-3 rounded-full' style={{backgroundColor: item.color}}>
                     </div>
-                    <span>{item.name}</span>
+                    <span className='dark:white'>{item.name}</span>
 
                 </div>
 
